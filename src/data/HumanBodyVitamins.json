@@ -1,0 +1,152 @@
+{
+  "id": "root",
+  "title": "Vitamins in Human Body",
+  "info": "Essential micronutrients",
+  "summary": "Vitamins are obtained primarily through diet. A balanced intake of fruits, vegetables, meat, dairy, grains, and exposure to sunlight ensures the body gets essential nutrients needed for overall health and proper body function.",
+  "children": [
+    {
+      "id": "diet",
+      "title": "Dietary Sources",
+      "info": "Food based intake",
+      "summary": "Vitamins are obtained primarily through diet. A balanced intake of fruits, vegetables, meat, dairy, grains, and exposure to sunlight ensures the body gets essential nutrients needed for overall health and proper body function.",
+      "children": [
+        {
+          "id": "fruits",
+          "title": "Fruits & Vegetables",
+          "info": "Natural vitamin rich",
+          "summary": "Fruits and vegetables are rich in natural vitamins like vitamin C and various B vitamins, which support immunity, energy metabolism, and overall wellness."
+        },
+        {
+          "id": "meat",
+          "title": "Meat & Dairy",
+          "info": "Animal based sources",
+          "summary": "Meat and dairy products provide essential vitamins such as B12, vitamin D, and fat-soluble vitamins that support energy, bone health, and cellular functions."
+        },
+        {
+          "id": "grains",
+          "title": "Grains & Nuts",
+          "info": "Plant nutrition",
+          "summary": "Grains and nuts are important plant-based sources of vitamins, particularly B vitamins and vitamin E, which help with energy production and antioxidant protection."
+        },
+        {
+          "id": "sunlight",
+          "title": "Sunlight & Fortified",
+          "info": "Vitamin D source",
+          "summary": "Sunlight exposure triggers the body to produce vitamin D, which is crucial for strong bones, immune function, and overall health. Fortified foods can supplement dietary sources."
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health Impact and Balance",
+      "info": "Optimal vitamin levels",
+      "summary": "Maintaining a proper balance of vitamins is key for health. Both deficiencies and excesses can lead to health issues, so understanding the right levels for the body is essential.",
+      "children": [
+        {
+          "id": "Defiencicy",
+          "title": "Deficiency",
+          "info": "Low vitamin levels",
+          "summary": "Vitamin deficiencies occur when the body lacks essential nutrients, leading to issues such as fatigue, weakened immunity, poor bone health, and developmental problems."
+        },
+        {
+          "id": "Excess",
+          "title": "Excess",
+          "info": "Overconsumption risks",
+          "summary": "Overconsumption of vitamins, especially fat-soluble ones, can cause toxicity and harmful health effects. Maintaining balanced intake is critical for safety and wellbeing."
+        }
+      ]
+    },
+    {
+      "id": "vitamins",
+      "title": "Vitamin Classifications",
+      "info": "Types of vitamins",
+      "summary": "Vitamins are categorized into water-soluble and fat-soluble types. Understanding their classifications helps in knowing how they are absorbed, stored, and utilized in the body.",
+      "children": [
+        {
+          "id": "water-soluble",
+          "title": "Water Soluble Vitamins",
+          "info": "Not stored long",
+          "summary": "Water-soluble vitamins, including vitamin C and B complex, are not stored in the body for long. They need regular intake through diet and support energy metabolism, immunity, and overall health.",
+          "children": [
+            {
+              "id": "vitaminC",
+              "title": "Vitamin C",
+              "info": "Immunity support",
+              "summary": "Vitamin C is crucial for strengthening the immune system, protecting against infections, and aiding in collagen production for skin and tissue health."
+            },
+            {
+              "id": "bcomplex",
+              "title": "B complex vitamins",
+              "info": "Energy metabolism",
+              "summary": "B complex vitamins support energy metabolism, help convert food into usable energy, and are essential for nerve and brain function."
+            }
+          ]
+        },
+        {
+          "id": "fat-soluble",
+          "title": "Fat Soluble Vitamins",
+          "info": "Stored in body",
+          "summary": "Fat-soluble vitamins such as A, D, E, and K are stored in body fat and the liver. They support long-term functions like vision, bone health, cell protection, and blood clotting.",
+          "children": [
+            {
+              "id": "vitaminA",
+              "title": "Vitamin A",
+              "info": "Vision health",
+              "summary": "Vitamin A is vital for good vision, immune function, and maintaining healthy skin and tissues."
+            },
+            {
+              "id": "vitaminD",
+              "title": "Vitamin D",
+              "info": "Bone strength",
+              "summary": "Vitamin D promotes calcium absorption, supports bone strength, and helps regulate the immune system."
+            },
+            {
+              "id": "vitaminE",
+              "title": "Vitamin E",
+              "info": "Cell protection",
+              "summary": "Vitamin E acts as an antioxidant, protecting cells from damage caused by free radicals and supporting overall cellular health."
+            },
+            {
+              "id": "vitaminK",
+              "title": "Vitamin K",
+              "info": "Blood clotting",
+              "summary": "Vitamin K is essential for blood clotting and maintaining strong bones by aiding calcium regulation in the body."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "key",
+      "title": "Key Bodily Roles",
+      "info": "Core body functions",
+      "summary": "Vitamins play vital roles in protecting cells, supporting the immune system, maintaining strong bones, and regulating energy metabolism, making them essential for overall bodily function.",
+      "children": [
+        {
+          "id": "antioxidant",
+          "title": "Anti Oxidant Protection",
+          "info": "Prevents cell damage",
+          "summary": "Certain vitamins, especially C and E, act as antioxidants that protect cells from oxidative stress and damage caused by free radicals."
+        },
+        {
+          "id": "immune",
+          "title": "Immune System Support",
+          "info": "Disease resistance",
+          "summary": "Vitamins such as A, C, D, and B6 enhance immune function, helping the body resist infections and recover from illnesses more effectively."
+        },
+        {
+          "id": "bone",
+          "title": "Bone Health",
+          "info": "Strong bones",
+          "summary": "Vitamins D, K, and A play critical roles in bone formation, calcium absorption, and maintaining bone strength to prevent fractures and osteoporosis."
+        },
+        {
+          "id": "energy",
+          "title": "Energy Metabolism",
+          "info": "Energy production",
+          "summary": "B complex vitamins assist in converting food into energy, supporting metabolism, and ensuring the body has the energy needed for daily activities and cellular processes."
+        }
+      ]
+    }
+  ]
+}

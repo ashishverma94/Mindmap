@@ -1,0 +1,118 @@
+{
+  "id": "root",
+  "title": "Marketing",
+  "info": "Strategies and channels",
+  "summary": "Marketing involves promoting products or services effectively to reach customers, drive engagement, and boost sales through strategic planning and execution.",
+  "children": [
+    {
+      "id": "strategy",
+      "title": "Strategy",
+      "info": "Planning and goals",
+      "summary": "Marketing strategy defines goals, target audiences, and the approaches used to achieve business growth and brand awareness.",
+      "children": [
+        {
+          "id": "digital",
+          "title": "Digital",
+          "info": "Online marketing",
+          "summary": "Digital marketing uses online channels such as social media, email, and websites to reach audiences and drive engagement."
+        },
+        {
+          "id": "content",
+          "title": "Content",
+          "info": "Value-driven material",
+          "summary": "Content marketing creates informative or entertaining material to attract, engage, and retain customers."
+        },
+        {
+          "id": "branding",
+          "title": "Branding",
+          "info": "Identity and recognition",
+          "summary": "Branding builds a consistent identity and message to make the business memorable and trustworthy."
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "title": "Channels",
+      "info": "Customer touchpoints",
+      "summary": "Marketing channels are the platforms and methods used to communicate with audiences and deliver campaigns effectively.",
+      "children": [
+        {
+          "id": "social",
+          "title": "Social Media",
+          "info": "Facebook, Instagram, etc.",
+          "summary": "Social media platforms allow businesses to engage directly with audiences, share content, and build communities."
+        },
+        {
+          "id": "email",
+          "title": "Email",
+          "info": "Direct messaging",
+          "summary": "Email marketing delivers personalized messages and promotions to targeted users, nurturing leads and driving conversions."
+        },
+        {
+          "id": "seo",
+          "title": "SEO",
+          "info": "Search optimization",
+          "summary": "Search Engine Optimization improves website visibility on search engines to attract organic traffic and potential customers."
+        },
+        {
+          "id": "ads",
+          "title": "Ads",
+          "info": "Paid campaigns",
+          "summary": "Paid advertising, such as PPC or display ads, targets specific audiences to boost brand awareness and sales quickly."
+        }
+      ]
+    },
+    {
+      "id": "metrics",
+      "title": "Metrics",
+      "info": "Measure success",
+      "summary": "Marketing metrics track performance and help refine strategies based on data, including engagement, leads, and conversions.",
+      "children": [
+        {
+          "id": "traffic",
+          "title": "Traffic",
+          "info": "Website visitors",
+          "summary": "Monitoring website traffic shows how many people visit and interact with your online presence."
+        },
+        {
+          "id": "conversion",
+          "title": "Conversion",
+          "info": "Turning visitors into customers",
+          "summary": "Conversion measures how effectively marketing efforts turn prospects into paying customers."
+        },
+        {
+          "id": "roi",
+          "title": "ROI",
+          "info": "Return on investment",
+          "summary": "ROI evaluates the profitability of marketing campaigns to ensure resources are used efficiently."
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "info": "Software and apps",
+      "summary": "Marketing tools help automate, track, and optimize campaigns for efficiency and effectiveness.",
+      "children": [
+        {
+          "id": "analytics",
+          "title": "Analytics",
+          "info": "Track performance",
+          "summary": "Analytics platforms collect and interpret data to improve decision-making and strategy refinement."
+        },
+        {
+          "id": "automation",
+          "title": "Automation",
+          "info": "Streamline campaigns",
+          "summary": "Marketing automation tools simplify repetitive tasks like email sequences, social posting, and lead management."
+        },
+        {
+          "id": "design",
+          "title": "Design",
+          "info": "Visual content",
+          "summary": "Design tools help create professional visuals for campaigns, ads, and social media content."
+        }
+      ]
+    }
+  ]
+}
